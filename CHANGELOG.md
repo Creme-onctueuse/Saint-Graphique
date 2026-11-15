@@ -31,7 +31,7 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versionnage [
 - La page passe de 815 à 570 Kio à données égales, car les valeurs répétées d'un fichier à l'autre ne sont embarquées qu'une fois. `data/computed/` reste complet.
 - Les tableaux de données ne se construisent que dans leur panneau ouvert.
 - `chart.ts`, `dataset.ts` et `inspector.ts` sont séparés par responsabilité.
-- Le dépôt devient public : les chiffres de l'Ifop et les positions lues sur les vidéos de Chris sont publiés avec leurs sources, et retirés sur demande. Le déploiement sur GitHub Pages suit chaque poussée dès que la variable `PAGES_ENABLED` est définie.
+- Le dépôt devient public : les chiffres de l'Ifop et les positions lues sur les vidéos de Chris sont publiés avec leurs sources, et retirés sur demande. Aucun site n'est publié depuis ce dépôt : la page s'ouvre en local.
 - La réserve se résume en une ligne toujours visible et les sources tiennent sur une ligne en fin de page ; chacune s'ouvre sur son détail. Les catégories ne sont nommées que si elles sont grandes ou ont de la place, et le zoom fait apparaître les autres.
 
 - La méthode des rangs s'appelle désormais `ranks` et s'affiche sous le libellé « Rangs reconstruits » : l'auteur de la reconstruction n'est plus cité que dans les crédits.

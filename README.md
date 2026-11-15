@@ -150,9 +150,7 @@ Ce que ces chiffres disent, et ne disent pas :
 
 ## Publication
 
-Le dépôt est public : [Creme-onctueuse/Saint-Graphique](https://github.com/Creme-onctueuse/Saint-Graphique). La page est un fichier unique, sans serveur ni requête externe, déployé sur GitHub Pages à l'adresse prévue <https://creme-onctueuse.github.io/Saint-Graphique/>.
-
-Pour mettre le site en ligne, une fois : *Settings → Pages → Source* = **GitHub Actions**, puis la variable de dépôt `PAGES_ENABLED` = `true`. Ensuite, chaque poussée sur `main` le met à jour.
+Le dépôt est public : [Creme-onctueuse/Saint-Graphique](https://github.com/Creme-onctueuse/Saint-Graphique). La page est un fichier unique, sans serveur ni requête externe. Aucun site web n'est publié depuis ce dépôt : la page s'ouvre en local depuis `saint-graphique.html` (voir [Ouvrir la carte](#ouvrir-la-carte)).
 
 **Retrait sur demande.** Les chiffres de l'Ifop et les positions lues sur les vidéos de Chris restent l'œuvre de leurs auteurs. Ils sont cités, et ne sont pas placés sous la licence du code. Si l'un d'eux souhaite une correction ou un retrait, une issue suffit.
 
